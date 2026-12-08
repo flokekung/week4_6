@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <!-- ทำให้หน้าเว็บเป็น Responsive รองรับทุกขนาดหน้าจอ -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Web - นพณัฐ เจติโคตร</title>
+    <link rel="icon" type="image/jpeg" href="im4.jpg">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            background-color: #f8f4ff;
+            font-family: Tahoma, sans-serif;
+            text-align: center;
+            color: #333333;
+        }
+
+        /* 1. Header */
+        header {
+            background-color: #5e17eb;
+            color: white;
+            padding: 30px 15px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 48px;
+        }
+        header p {
+            margin: 8px 0 0;
+            font-size: 16px;
+            color: #e6d6ff;
+        }
+
+        /* 2. Nav */
+        nav {
+            background-color: #3b0d99;
+            padding: 12px 10px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            padding: 8px 16px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+        nav a:hover, nav a.active {
+            background-color: #8a2be2;
+        }
+
+        /* 3. Main Content */
+        main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+        h2 {
+            color: #5e17eb;
+            margin-top: 25px;
+        }
+        hr {
+            border: 1px solid #d1b3ff;
+            width: 70%;
+            margin: 30px auto;
+        }
+
+        /* รูปภาพ Responsive */
+        img {
+            max-width: 100%;
+            height: auto;
+            margin: 8px;
+        }
+
+        /* กล่องวิดีโอ YouTube Responsive (16:9) */
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            max-width: 720px;
+            margin: 20px auto;
+            padding-bottom: 56.25%; /* อัตราส่วน 16:9 */
+            height: 0;
+            overflow: hidden;
+            border: 3px solid #8a2be2;
+            border-radius: 12px;
+            background-color: #000;
+        }
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* ตาราง Responsive */
+        .table-container {
+            overflow-x: auto;
+        }
+        table {
+            margin: 0 auto;
+            border-collapse: collapse;
+            width: 100%;
+            max-width: 700px;
+            background-color: #ffffff;
+        }
+        th, td {
+            border: 1px solid #8a2be2;
+            padding: 12px;
+        }
+        th {
+            background-color: #5e17eb;
+            color: white;
+        }
+
+        ul {
+            display: inline-block;
+            text-align: left;
+            font-size: 16px;
+            line-height: 1.8;
+            max-width: 700px;
+        }
+
+        /* 4. Footer */
+        footer {
+            background-color: #3b0d99;
+            color: #e6d6ff;
+            padding: 20px 15px;
+            font-size: 14px;
+            margin-top: 30px;
+        }
+
+        /* ปรับขนาดตัวอักษรเมื่อเปิดบนมือถือ */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 32px;
+            }
+            nav a {
+                font-size: 14px;
+                padding: 6px 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. HEADER -->
+    <header>
+        <h1>Personal Web</h1>
+        <p>เว็บไซต์แนะนำตัวและรวบรวมผลงาน (Portfolio)</p>
+    </header>
+
+    <!-- 2. NAV -->
+    <nav>
+        <a href="index.html" class="active">หน้าแรก (Home)</a>
+        <a href="#portfolio">ผลงาน (Portfolio)</a>
+        <a href="#video">วิดีโอแนะนำ</a>
+        <a href="contact.html">ติดต่อเรา (Contact)</a>
+    </nav>
+
+    <!-- 3. MAIN CONTENT (รูปภาพ ตัวอักษร และคลิป YouTube) -->
+    <main>
+        <!-- ข้อมูลส่วนตัว -->
+        <section>
+            <img src="im4.jpg" alt="รูปภาพของนายนพณัฐ เจติโคตร" width="250" style="border: 5px solid purple; border-radius: 15px;">
+
+            <h2>ข้อมูลส่วนตัว (Profile)</h2>
+            <p style="font-size: 18px; line-height: 1.8;">
+                <b>รหัสนักศึกษา:</b> 66409423 <br>
+                <b>ชื่อ-นามสกุล:</b> นายนพณัฐ เจติโคตร<br>
+                <b>สาขาวิชา:</b> <i>นวัตกรรมธุรกิจดิจิทัล</i><br>
+                <b>คณะ:</b> เทคโนโลยีสารสนเทศ<br>
+                <b>มหาวิทยาลัย:</b> <mark style="background-color: #e6d6ff;">มหาวิทยาลัยศรีปทุม วิทยาเขตขอนแก่น</mark>
+            </p>
+
+            <blockquote style="font-style: italic; color: #5e17eb; font-size: 16px;">
+                <q>เรียนรู้จากการลงมือทำจริง และพัฒนาตัวเองให้ดีขึ้นในทุกวัน</q>
+            </blockquote>
+        </section>
+
+        <hr>
+
+        <!-- ผลงาน (รูปภาพ + ตัวอักษร) -->
+        <section id="portfolio">
+            <h2>ผลงาน (Portfolio)</h2>
+            <p style="font-size: 16px;">
+                <b>1. การออกแบบ UI/UX แอปพลิเคชันและเว็บไซต์</b><br>
+                ออกแบบหน้าตาแอปพลิเคชัน Delivery App ด้วย Figma โดยเน้นความสวยงามและการใช้งานที่เข้าใจง่าย
+            </p>
+            <img src="im2.png" alt="รูปผลงานการออกแบบ 1" width="400" style="border: 3px solid #8a2be2; border-radius: 10px;">
+            <img src="image.png" alt="รูปผลงานการออกแบบ 2" width="345" style="border: 3px solid #8a2be2; border-radius: 10px;">
+        </section>
+
+        <hr>
+
+        <!-- คลิปวิดีโอ YouTube (iframe) -->
+        <section id="video">
+            <h2>คลิปวิดีโอที่น่าสนใจ (YouTube)</h2>
+            <p style="font-size: 16px;">ตัวอย่างวิดีโอการเรียนรู้การพัฒนาเว็บไซต์และการออกแบบดิจิทัล</p>
+            <div class="video-wrapper">
+                <iframe 
+                    src="https://www.youtube.com/embed/qz0aGYrrlhU" 
+                    title="YouTube video player" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- ทักษะ -->
+        <section>
+            <h2>ทักษะและเครื่องมือที่ใช้ (Skills)</h2>
+            <div class="table-container">
+                <table>
+                    <tr>
+                        <th>ด้านทักษะ</th>
+                        <th>โปรแกรม / ภาษาที่ใช้</th>
+                        <th>ระดับความถนัด</th>
+                    </tr>
+                    <tr>
+                        <td>UI/UX Design</td>
+                        <td>Figma, Canva</td>
+                        <td>ดี</td>
+                    </tr>
+                    <tr>
+                        <td>Web Development</td>
+                        <td>HTML, CSS, GitHub</td>
+                        <td>ปานกลาง</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- กิจกรรม -->
+        <section>
+            <h2>กิจกรรมต่าง ๆ (Activities)</h2>
+            <ul>
+                <li>เข้าร่วมกิจกรรมอบรมเชิงปฏิบัติการภายในสาขาวิชานวัตกรรมธุรกิจดิจิทัล</li>
+                <li>ทำโปรเจกต์ออกแบบและพัฒนาเว็บไซต์ร่วมกับเพื่อนในคณะเทคโนโลยีสารสนเทศ</li>
+                <li>เข้าร่วมกิจกรรมสัมพันธ์ของมหาวิทยาลัยศรีปทุม วิทยาเขตขอนแก่น</li>
+            </ul>
+            <br>
+            <img src="im1.jpg" alt="รูปภาพกิจกรรม" width="400" style="border: 3px solid #8a2be2; border-radius: 10px;">
+        </section>
+    </main>
+
+    <!-- 4. FOOTER -->
+    <footer>
+        <p>จัดทำโดย นายนพณัฐ เจติโคตร | สาขาวิชานวัตกรรมธุรกิจดิจิทัล</p>
+    </footer>
+
+</body>
+</html>
